@@ -1,6 +1,6 @@
 # Fabrício M. Baraúna
 
-**IT Management · Technology Governance · Solution Architecture**
+**MarTech & Applied AI · E-commerce, Data & Automation · Solution Architecture**
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-barauna93/)
 [![Lattes](https://img.shields.io/badge/-Lattes_CV-005A8E?style=flat-square)](http://lattes.cnpq.br/3020494210907887)
@@ -10,28 +10,29 @@
 
 ## About
 
-Technology professional with **5+ years** in a production e-commerce environment (80k+ SKUs) at Bemol, working across digital operations, automation, data analytics and process improvement. I turn operational problems into **indicators, controls and business decisions**, with a focus on IT management, technology governance, financial efficiency and, later on, solution architecture.
+I connect marketing, data and technology to solve business problems in large-scale e-commerce.
 
-> Technology professional with experience in digital operations, automation, data analytics and process improvement. Focused on IT management, technology governance, financial efficiency and solution architecture.
+For 6+ years at Bemol (80k+ SKUs), I have built the automations and integrations behind the company's digital operation, working with the e-commerce, marketing, SEO and technology teams. I own problems end to end: find the root cause, design the solution, ship it to production and measure the result.
 
-**Results delivered at Bemol (e-commerce, 80k+ SKUs):**
-- +R$81M in organic revenue (+53.9%)
-- −78% in critical production errors
-- −70% in operational analysis time via Python automation
+**Results, together with Bemol's e-commerce and SEO teams:**
+- **+59.2% organic revenue** (+R$65M), Jan 2025–Dec 2026 vs. the previous 24 months, growing almost twice as fast as the whole site
+- **+44% revenue per organic session**
+- **+38% organic clicks** on Google Search, Nov 2026 vs. Nov 2025
+- **−70% operational analysis effort** through Python automation
 
 ---
 
-## Career Direction
+## Where I'm Heading
 
-I don't want to leave technology to become "just a manager", nor follow a purely technical path. The goal is to understand technology, run its operations, control its costs, establish governance and make architectural decisions aligned with the business.
-
-**IT Management → IT Governance → Solution Architecture → Strategic Technology Management**
+**MarTech Solutions Architect with Applied AI**: designing the technology, data and AI ecosystem behind marketing, media and customer relationships.
 
 | Stage | Focus | Timeline |
 | --- | --- | --- |
-| **1. IT Management & Governance** *(current priority)* | Service management, budgets, contracts, vendors, KPIs/SLAs, leadership, risk and controls | Nov 2026 – Oct 2027 |
-| **2. Solution Architecture & Cloud** | Enterprise/solution architecture, Azure, integration & APIs, security, resilience, data architecture, FinOps | From Nov 2027 |
-| **3. Strategic Technology Management** | Portfolio, investment decisions, digital transformation, technology strategy | Long term |
+| **1. Showcase & practical AI** *(now)* | LLM APIs, automation (n8n), AI-assisted development, case studies | Jan–Mar 2027 |
+| **2. Advanced AI & MarTech** | RAG, agents & MCP, evals; GA4 + BigQuery, server-side tracking, CRM/CDP, consent | Apr–Sep 2027 |
+| **3. Bridge role** | AI & Automation Specialist or MarTech Specialist | Oct 2027–2028 |
+| **4. MarTech Solutions Architect** | Marketing ecosystem architecture, vendor selection, TCO, roadmaps | 2029–2030 |
+| **5. Leadership** | Head of MarTech / Growth | 2031+ |
 
 ---
 
@@ -39,65 +40,61 @@ I don't want to leave technology to become "just a manager", nor follow a purely
 
 | Domain | Focus |
 | --- | --- |
-| **IT Management** | Service management · vendors & contracts · budget & cost control · KPIs and SLAs · project portfolio · risk & continuity · team leadership |
-| **IT Governance** | ITIL 4 · COBIT · process & control management · asset & license management · information security, LGPD, ISO 27001 fundamentals |
-| **Financial Management** | MBA in Financial Management · IT cost analysis · FinOps fundamentals · data-driven investment decisions |
-| **Data & Automation** | SQL · Python · Power BI · Databricks (applied work) · API integrations (VTEX, GA4) |
-| **Solution Architecture** *(next stage)* | Azure · hybrid/multicloud · integration & APIs · identity & security · high availability & DR · Well-Architected & Cloud Adoption Frameworks |
-| **Tooling (work)** | TypeScript · Node.js · React · Next.js · PostgreSQL · Redis · GitHub Actions · Linux · Git |
-
----
-
-## Learning Path
-
-**In progress / planned (priority order)**
-1. Leadership & people management (Alura)
-2. ITIL 4 Foundation
-3. COBIT Foundation
-4. FinOps Practitioner
-5. Power BI for IT indicators (PL-300 optional)
-6. English toward C1
-
-**Completed:** DevOps Essentials for Data Engineering · Microsoft Power BI for Business Intelligence
-
-**Next stage (from Nov 2027):** Azure Administrator (AZ-104) → Azure Infrastructure Solutions Design (AZ-305) → Azure Solutions Architect Expert
-
-**Deliberately on hold** until there is a concrete need: Terraform Associate, CKA, AZ-400, AZ-500.
+| **MarTech Architecture** *(main track)* | Platform & integration mapping · vendor evaluation (CRM, CDP, analytics, automation, media) · TCO & business cases · implementation roadmaps |
+| **Applied AI** | LLM APIs (Claude, OpenAI) · context engineering · RAG · agents & MCP · evals · cost & security of AI solutions |
+| **Marketing Data** | GA4 · Google Search Console · BigQuery · Databricks · SQL · attribution · consent & LGPD |
+| **Technical SEO & Platform** | VTEX · indexing & rendering · Core Web Vitals · catalog quality · redirects |
+| **Automation & Integration** | Python · REST APIs · webhooks · n8n · GitHub Actions |
+| **Product Marketing & Growth** | Positioning · go-to-market · funnel · CAC, LTV, ROAS |
 
 ---
 
 ## Featured Projects
 
-These projects serve as hands-on evidence of analytical skill, systems thinking and operational improvement.
+Each project shows the problem, the solution, my part and the result.
 
-### ⚙️ Production Automation Pipeline — Bemol (5 years)
-> Python · VTEX API · GitHub Actions
+### ⚙️ Catalog Automation Pipeline · Bemol
+> Python · VTEX API · Databricks · GitHub Actions
 
-Large-scale automation system processing 80k+ SKUs via VTEX API. Thread-safe concurrency control, rate limiting, dual authentication with fallback.
+Large-scale automation processing 80k+ SKUs through the VTEX API: concurrency control, rate limiting, authentication with fallback, and CI/CD with lint, tests, SAST and secret scanning.
 
-- −70% in operational analysis time
-- −78% in critical production errors
-- CI/CD with lint, tests, SAST and secret scanning — no hardcoded credentials
+- Automated alt text for the whole product catalog
+- −70% operational analysis effort
+
+### 🏷️ `vtex-duplicate-brand-mapping`
+> Python · VTEX API
+
+Audit and fix of duplicated brands in the VTEX catalog that were hurting on-site search, plus a platform rule to prevent new duplicates.
 
 ### 🔗 `tex-url-automator`
 > Python
 
-Internal tool for Bemol's e-commerce team. Automates ingestion, cleaning, filtering and dispatching of 301 redirects to the VTEX Rewriter.
+Automates ingestion, cleaning, filtering and dispatch of 301 redirects to the VTEX Rewriter, including recovery of 404 URLs matched against the product feed.
 
-### 🔍 `get-sku-form-url`
-> Python · Streamlit
+### 🤖 `Orbita`
+> TypeScript · Claude API · SimilarWeb API
 
-Streamlit application that extracts VTEX product SKU details directly from e-commerce URLs.
+AI chat that answers questions about any website's traffic, audience and performance, with no dashboard needed.
 
 ### 📈 `report-ga4-api`
 > Python
 
-Collects complete Google Analytics 4 data and automatically populates spreadsheets.
+Collects Google Analytics 4 data and populates reports automatically.
 
-### 🤖 `Orbita`
-> TypeScript
+### 📊 `cwv-lakehouse`
+> Python · Databricks · Next.js
 
-Smart chat combining the Anthropic (Claude) API with the SimilarWeb API, so anyone can ask about traffic, audience and performance of any website without a dashboard.
+Web performance and technical SEO observability: PageSpeed, CrUX and Search Console data stored in a lakehouse.
+
+---
+
+## Learning Path
+
+**Now:** LLM APIs and agents (Claude, OpenAI) · n8n · Supabase · Google Analytics certification · English toward C1
+
+**Next:** RAG and evals · GA4 + BigQuery · server-side tracking · HubSpot and RD Station certifications
+
+**Completed:** DevOps Essentials for Data Engineering · Power BI for Business Intelligence · SQL (Alura) · Python OOP (Alura)
 
 ---
 
@@ -105,14 +102,15 @@ Smart chat combining the Anthropic (Claude) API with the SimilarWeb API, so anyo
 
 | Degree | Institution | Period |
 | --- | --- | --- |
-| Postgraduate – DevOps & Cloud Platform Engineering with AI | PUC Minas | 2026–2027 |
+| MBA – Marketing Management: MarTech & AdTech | Galícia Educação | — |
 | MBA – Financial Management | Faculdade Focus | 2024 |
-| Postgraduate – Software Engineering | FAVENI | 2022–2023 |
-| Postgraduate – Project Management | ESAB | — |
+| MBA – Big Data & Competitive Intelligence | Descomplica | 2022–2023 |
+| Postgraduate – Project Management | Faculdade Alphaville | 2023 |
+| Postgraduate – Software Engineering | FAVENI | 2021–2023 |
 | BSc – Information Systems | ESAB | 2017–2021 |
 
 ---
 
-📫 **Open to IT Management, IT Governance and Planning & Control roles**
+📫 **Open to MarTech, Marketing Technology and AI & Automation roles**
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-barauna93/)
